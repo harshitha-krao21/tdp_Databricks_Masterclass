@@ -1,1 +1,1 @@
-# tdp_Databricks_Masterclass
+A comprehensive Databricks Masterclass covering Apache Spark, PySpark, Delta Lake, Unity Catalog, Medallion Architecture, data pipelines, and real-world data engineering projects through hands-on tutorials and practical demonstrations.
